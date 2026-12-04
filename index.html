@@ -93,14 +93,7 @@
                 flex-direction: column !important;
                 box-sizing: border-box !important;
                 padding: 24px !important;
-                gap: 10px !important;
             }
-            /* Espaçamento da linha do tempo para acomodar oito experiências em A4 */
-            main .space-y-3 > :not([hidden]) ~ :not([hidden]) {
-                margin-top: 9px !important;
-                margin-bottom: 0 !important;
-            }
-
             /* Garante que o cabeçalho mobile fica oculto na impressão */
             header.block {
                 display: none !important;
@@ -131,7 +124,7 @@
     </div>
 
     <!-- Container do Currículo (Grade Exata A4 no Desktop, Fluido no Mobile) -->
-    <div class="page-container bg-white shadow-2xl overflow-hidden flex flex-col md:flex-row w-full max-w-[210mm] md:min-h-[297mm] h-auto min-h-screen relative text-sm md:rounded-lg">
+    <div class="page-container bg-white shadow-2xl overflow-hidden flex flex-col md:flex-row w-full max-w-[210mm] md:min-h-[297mm] md:h-[297mm] h-auto min-h-screen relative text-sm md:rounded-lg">
         
         <!-- Cabeçalho Exclusivo para Mobile -->
         <header class="block md:hidden w-full bg-slate-900 text-center p-6 border-b border-slate-800">
@@ -305,7 +298,7 @@
                     <i class="fas fa-briefcase text-[10px] accent-color"></i> Experiência Profissional
                 </h3>
                 
-                <!-- Linha do Tempo Profissional (8 experiências) -->
+                <!-- Linha do Tempo com Distribuição Editorial Perfeita (8 Experiências no Total) -->
                 <div class="border-l border-slate-200 ml-1.5 pl-4 space-y-3 relative flex flex-col justify-start text-[9.5px]">
                     
                     <!-- Experiência 1 (BSD) -->
@@ -313,9 +306,9 @@
                         <div class="timeline-dot"></div>
                         <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-0.5">
                             <h4 class="text-[11px] font-bold text-slate-800">Senior Art Director</h4>
-                            <span class="text-[7.5px] font-semibold text-slate-500 bg-slate-100 px-1.5 py-0.5 rounded">2026 – Atual</span>
+                            <span class="text-[7.5px] font-semibold text-slate-500 bg-slate-100 px-1.5 py-0.5 rounded">Jun/2026 – Atual</span>
                         </div>
-                        <h5 class="text-[9.5px] font-semibold text-slate-500 mb-0.5">BSD – Brincar Se Divertir <span class="text-slate-400 font-normal ml-1 border-l border-slate-300 pl-1">• PJ</span></h5>
+                        <h5 class="text-[9.5px] font-semibold text-slate-500 mb-0.5">BSD – Brincar Se Divertir <span class="text-slate-400 font-normal ml-1 border-l border-slate-300 pl-1">• Full-time</span></h5>
                         <p class="text-slate-600 leading-relaxed text-left">
                             Direção de arte para marcas e linhas de brinquedos, com criação de embalagens, facas técnicas e fechamento de arquivos para produção gráfica na China. Desenvolvimento de conteúdo para redes sociais, motion design, produção audiovisual e modelagem 3D aplicada ao desenvolvimento de produtos.
                         </p>
@@ -326,11 +319,11 @@
                         <div class="timeline-dot"></div>
                         <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-0.5">
                             <h4 class="text-[11px] font-bold text-slate-800">Senior Brand Designer</h4>
-                            <span class="text-[7.5px] font-semibold text-slate-500 bg-slate-100 px-1.5 py-0.5 rounded">2026</span>
+                            <span class="text-[7.5px] font-semibold text-slate-500 bg-slate-100 px-1.5 py-0.5 rounded">Nov/2025 – Jun/2026</span>
                         </div>
                         <h5 class="text-[9.5px] font-semibold text-slate-500 mb-0.5">Brentwood <span class="text-slate-400 font-normal ml-1 border-l border-slate-300 pl-1">• Full-time</span></h5>
                         <p class="text-slate-600 leading-relaxed text-left">
-                            Atuação estratégica no marketing corporativo, desenvolvendo campanhas, peças digitais e institucionais, e fortalecendo o branding da marca. Liderança em direção de arte e produção de conteúdos.
+                            Direção de arte e fortalecimento do branding da marca, com desenvolvimento de campanhas, peças digitais e institucionais para o marketing corporativo.
                         </p>
                     </div>
 
